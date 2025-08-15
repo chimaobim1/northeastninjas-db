@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Python (if used for tooling)
+__pycache__/
+*.pyc
+
+# SQL Developer / temp
+*.log
+*.tmp
+*.spool
